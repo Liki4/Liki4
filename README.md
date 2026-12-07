@@ -107,6 +107,7 @@ Extended Next-hop: Yes
 
 ### Some Fun Stuff :p
 
+- **[OnePlus_KernelSU_SUSFS](https://github.com/Liki4/OnePlus_KernelSU_SUSFS)** - KSUN+SUSFS kernel builds for OnePlus 13 OxygenOS.
 - **[qnap-openlist-webdav](https://github.com/Liki4/qnap-openlist-webdav)** — OpenList packages for QNAP NAS.
 - **[CarAdb](https://github.com/Liki4/CarAdb)** — Rootless ADB over WireGuard for Android head units.
 - **[VeloVerse](https://github.com/Liki4/VeloVerse)** — Indoor cycling with route simulation and ride sync.
@@ -119,6 +120,7 @@ Extended Next-hop: Yes
 - **[y01and3/termius-export](https://github.com/y01and3/termius-export)** — Offline Termius export to OpenSSH, Tabby, and more.
 - **[KennelROMs/MartiniEvoX](https://github.com/KennelROMs/MartiniEvoX)** — Evolution X build tools for OnePlus 9RT (martini).
 - **[lxtsuddy/verify-code-relay](https://github.com/lxtsuddy/verify-code-relay)** — Forward email codes and sign-in links to Telegram.
+- **[lxtsuddy/submarine-sync-server-rs](https://github.com/lxtsuddy/submarine-sync-server-rs)** - Submarine sync server in Rust.
 
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Liki4)
